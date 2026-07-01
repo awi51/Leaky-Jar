@@ -19,7 +19,7 @@ Intigriti's June Bonus challenge by ProxyNomadd
 | **Endpoint / vulnerable component** | `POST https://leakyjar.intigriti.io/share` |
 | **Type** | CWE-352 Cross-Site Request Forgery (Other) |
 | **CVSS vector** | `CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:N/SC:N/SI:N/SA:N` |
-| **IP address used for testing** | *(use the "Fetch my IP" button — recommended)* |
+
 
 The three large text fields (Proof of Concept, Impact, Recommended Solution) are provided as ready-to-paste blocks below.
 
