@@ -201,6 +201,7 @@ attacker can both read and silently write the victim's private recipe box.
   • Zero clicks from the victim once the URL is queued via /submit; the
     bot only has to load the page.
 ```
+<img width="1918" height="974" alt="1" src="https://github.com/user-attachments/assets/6ac961c5-e782-4120-95f3-cd40d94e55d2" />
 
 ---
 
