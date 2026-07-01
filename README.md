@@ -50,7 +50,7 @@ Paste these selections one by one into the Intigriti CVSS calculator:
 
 ---
 
-## 📝 Proof of Concept / description — *paste into the PoC field*
+## 📝 Proof of Concept / description 
 
 ```
 # Summary
@@ -204,7 +204,7 @@ attacker can both read and silently write the victim's private recipe box.
 
 ---
 
-## 💥 Impact — *paste into the Impact field*
+## 💥 Impact 
 
 ```
 # Direct impact (demonstrated)
@@ -269,7 +269,7 @@ direct message, an email, or any external channel — is exposed identically.
 
 ---
 
-## 🔧 Recommended solution — *paste into the Recommended solution field*
+## 🔧 Recommended solution 
 
 ```
 The root cause is the combination of (a) a state-changing POST endpoint
@@ -379,20 +379,5 @@ If the form allows attachments, attach the following to make the report stand ou
 4. *(Optional)* A 30-second screen recording showing: submitting the URL via `/submit` → waiting → reloading `/vault` → opening the admin's shared box → flag visible.
 
 ---
-
-## ✅ Pre-submit checklist
-
-- [ ] Title pasted
-- [ ] Asset set to `https://leakyjar.intigriti.io` (Tier 2)
-- [ ] Endpoint set to `POST https://leakyjar.intigriti.io/share`
-- [ ] Type = **CWE-352 Cross-Site Request Forgery (Other)**
-- [ ] CVSS 4.0 selectors set as listed above (AV:N / AC:L / AT:N / PR:N / UI:P / VC:H / VI:H / VA:N / SC:N / SI:N / SA:N)
-- [ ] PoC text pasted
-- [ ] Impact text pasted
-- [ ] Recommended solution text pasted
-- [ ] IP populated via "Fetch my IP"
-- [ ] Flag included in PoC: `INTIGRITI{019ef404-1e44-7748-bdcf-ca7b12dbfee0}`
-- [ ] Screenshots attached
-- [ ] Submitted before **29/06/2026 23:59 UTC**
 
 Good luck — go grab that swag. 🏆🍪
